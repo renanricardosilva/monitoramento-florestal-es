@@ -2,3 +2,8 @@ dados/
 .venv/
 .ipynb_checkpoints/
 *.pbix
+
+# Dados reais do aplicativo de triagem: nunca entram no repositório
+aplicativo/dados.json
+.env
+.env.*
